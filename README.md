@@ -33,3 +33,8 @@ pip install -r requirements.txt
 Run the project:
 
 python main.py
+
+
+Download the automation demonstration video:
+
+[Download Cadastro-Automation.mp4](Cadastro-Automation.mp4)
